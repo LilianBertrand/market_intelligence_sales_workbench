@@ -181,6 +181,6 @@ Future improvements could include:
     
 ---
 
-## Link demo 
+## Live demo 
 
 https://marketintelligencesalesworkbench-a6y8jzqscpagky5flwnsrs.streamlit.app/
