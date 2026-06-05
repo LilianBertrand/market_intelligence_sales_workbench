@@ -178,4 +178,9 @@ Future improvements could include:
 8. Streamlit Cloud deployment.
 9. Authentication layer.
 10. Automated daily market briefing.
+    
+---
 
+## Link demo 
+
+https://marketintelligencesalesworkbench-a6y8jzqscpagky5flwnsrs.streamlit.app/
