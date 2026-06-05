@@ -152,55 +152,6 @@ market_intelligence_sales_workbench_v2/
 
 ---
 
-## Installation
-
-Create and activate a virtual environment:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the application:
-
-```bash
-streamlit run app.py
-```
-
----
-
-## Interview Positioning
-
-Suggested explanation:
-
-> I developed a Python and Streamlit market intelligence workbench designed for a Sales desk. The dashboard screens a multi-asset universe, computes performance and risk indicators, ranks opportunities through a transparent composite score, assesses simplified suitability based on client risk profiles, maps underlyings to potential product families and generates a desk briefing for client preparation.
-
-Shorter version:
-
-> This project is a Sales desk preparation tool. It connects market monitoring, risk analytics, opportunity screening, product mapping and client suitability in one professional dashboard.
-
----
-
-## Why This Project Is Relevant for Sales Roles
-
-The project is relevant because it shows the ability to:
-
-- understand market movements;
-- identify client-relevant underlyings;
-- compare opportunities across asset classes;
-- frame risks clearly;
-- think in terms of product suitability;
-- automate recurring Sales preparation tasks;
-- communicate financial information in a structured way.
-
----
-
 ## Limitations
 
 The project is intentionally transparent about its limitations:
@@ -228,8 +179,3 @@ Future improvements could include:
 9. Authentication layer.
 10. Automated daily market briefing.
 
----
-
-## Disclaimer
-
-This dashboard is a student project for educational and interview demonstration purposes. It does not constitute financial advice, investment research, a portfolio recommendation, financial solicitation or a MiFID suitability assessment.
